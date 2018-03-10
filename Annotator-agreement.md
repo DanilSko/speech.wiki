@@ -7,7 +7,7 @@
 Mean = 0.84725
 
 
-### Ира С и Даня
+### Ира С. и Даня
 * Speech Kappa = 0.983
  *  Said Kappa Kappa = 0.99
 * Author_comment Kappa = 0.957
